@@ -1,5 +1,6 @@
 # Datatypes-Read and Print a String in Python
-
+Name: S Kamalika
+Reg No: 26011027
 ## 🎯 Aim
 To write a Python program to read a string from the user and then print it.
 
@@ -9,7 +10,15 @@ To write a Python program to read a string from the user and then print it.
 3. Print the value stored in the variable.
 
 ## 🧾 Program
-
+~~~
+men_stepped_on_the_moon = input("Enter a string: ")
+print(men_stepped_on_the_moon)
+~~~
 ## Output
+~~~
+Enter a string: Hello Python!
+Hello Python!
+~~~
 
 ## Result
+The program reads and prints the entered string.

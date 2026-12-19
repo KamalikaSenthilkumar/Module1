@@ -12,7 +12,26 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
+Name: S Kamalika
+Reg No: 26011027
+~~~
+a = int(input("Enter an integer: "))
 
+if a%2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
+~~~
 ## Output
-
+For an input of 8:
+~~~
+Enter an integer: 12
+EVEN
+~~~
+For an input of -5:
+~~~
+Enter an integer: -5
+ODD
+~~~
 ## Result
+The program correctly identifies postive and negative integers as even or odd.
